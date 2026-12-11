@@ -1,6 +1,6 @@
 # Ghar ka Register — your home's book, on this device only
 
-A free, open-source, local-first household book for a Pakistani home:
+A free, local-first household book for a Pakistani home:
 staff pay and advances, daily deliveries (doodhwala, gas, water…),
 money lent and borrowed (udhaar), bill due dates, documents and their
 expiry, and the medicine cabinet — in one private, PIN-locked place,
